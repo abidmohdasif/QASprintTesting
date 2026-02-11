@@ -23,3 +23,21 @@ What I'm Doing: Ensuring the bugs are actually bugs, and not issues within other
 Karim (Tester) - 
 What I've Done: Found issue with settings change in text speed 
 What I'm Doing: Testing for more errors 
+
+
+2/11/2026
+Simone (Flex Support) -
+What I've Done: Documented the bugs found from testers and wrote the standup notes.
+What I'm Doing:
+
+Abid (Tester) - 
+What I've Done: Tested and found multiple bugs from Marcus's game.
+What I'm Doing:
+
+Masoud (Test Lead) -
+What I've Done: Tested the game "CHRISTOFER: THE RISE OF MARK-HAM" and found bugs. 
+What I'm Doing:
+
+Karim (Tester) -
+What I've Done: Found issue with settings change in text speed.
+What I'm Doing:
